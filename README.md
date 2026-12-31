@@ -16,6 +16,10 @@ Download the latest AppCloner APK from the repository’s **Releases** section a
 
 A clone starts with fresh data and depends on the original app installed on the phone. Uninstalling the original also removes its clones. An app added from an APK has its own installation in AppCloner.
 
+AppCloner’s features were tested on:
+- **Motorola Edge 70 Fusion** running **Android 17**;
+- **Samsung Galaxy Tab S6** running **Android 12**.
+
 ## Home screen shortcuts and mounted folders
 
 - **Home screen shortcuts.** In the desired space, tap the app in the list and choose **Add to Home screen**. Confirm the shortcut if prompted. It opens that copy directly from your Home screen. The launcher must support pinned shortcuts.
