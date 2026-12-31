@@ -4,7 +4,7 @@
 
 AppCloner is a virtual environment for Android apps. It runs apps inside separate spaces on the same phone, so you can keep multiple copies of an app, each with its own data, settings, and sign-ins. You can clone an app already on your phone or install an APK directly into a space.
 
-**Release status.** AppCloner is currently closed-source. This repository publishes only ready-to-install APK releases. The AppCloner source code is unpublished.
+**Release status.** AppCloner is currently closed-source. This repository publishes only ready-to-install APK releases. The source code is not publicly available.
 
 ## Install and get started
 
